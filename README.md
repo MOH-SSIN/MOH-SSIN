@@ -36,10 +36,6 @@
   <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/profile-3d-contrib/profile-3d-transparent.svg" width="100%" alt="3D view of my GitHub contributions"/>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/stats.svg" width="100%" alt="GitHub stats: contributions, public repos, stars, followers and top languages"/>
-</p>
-
 <br>
 
 ## 📫 Connect with me
