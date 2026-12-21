@@ -30,11 +30,14 @@
 
 <br>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MOH-SSIN&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=C8BE25&icon_color=C8BE25&hide=contribs,issues" alt="GitHub Stats" height="180">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOH-SSIN&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=C8BE25&hide=cmake,makefile,shell&langs_count=8" alt="Top Languages" height="180">
+  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/profile-3d-contrib/profile-3d-transparent.svg" width="100%" alt="3D view of my GitHub contributions"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/stats.svg" width="100%" alt="GitHub stats: contributions, public repos, stars, followers and top languages"/>
 </p>
 
 <br>
