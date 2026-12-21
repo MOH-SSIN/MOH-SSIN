@@ -12,19 +12,13 @@
 </p>
 <br>
 
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+## About me
 
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+> I love using software as a solution for every problem.
 
-<br><br>
-
-- :school: I am a `Student` at **42 Network** and **École Supérieure de Technologie (EST)**.  
-- :technologist: I love using software as a solution for every `problem`.  
-- :computer: I am passionate about `C programming`, `System Programming`, and `Web Development`.  
-- :nerd_face: Always `learning new things` and improving my skills.  
-- :rocket: Exploring new technologies and building `projects`.  
-- :thinking: I'm currently open to a new `internship` or `job opportunity`.  
-- :boom: Check out my [GitHub](https://github.com/MOH-SSIN) for my projects and contributions.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/about.svg" width="820" alt="About Mohcine: full-stack developer and software engineer, student at 1337 Coding School and EST, focus on C, systems and web, open to internship or job"/>
+</p>
 
 <br>
 
