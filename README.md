@@ -22,6 +22,19 @@
 
 <br>
 
+## Projects
+
+| Project | Stack | What it is |
+| :-- | :-- | :-- |
+| [**DefendSOC**](https://github.com/MOH-SSIN/DefendSOC) | TypeScript, NestJS, FastAPI, React, PostgreSQL, Wazuh | Security operations dashboard, team of 5. My part: authentication (email OTP, Google OAuth, TOTP 2FA). [Original repo](https://github.com/bchafi/DefendSOC) |
+| [**Minishell**](https://github.com/MOH-SSIN/Minishell) | C | A Unix shell: parsing, pipes, redirections, signals |
+| [**Philosophers**](https://github.com/MOH-SSIN/Philosophers) | C | Threads, mutexes and the dining philosophers problem |
+| [**Inception**](https://github.com/MOH-SSIN/Inception) | Docker, Nginx, Shell | Multi-container infrastructure built with Docker Compose |
+| [**ft_irc**](https://github.com/MOH-SSIN/IRC_TEAM) | C++98 | IRC server written from scratch (team project) |
+| [**Cub3D**](https://github.com/MOH-SSIN/Cub3D) | C | Ray-casting 3D engine |
+
+<br>
+
 ## Languages & Tools
 
 <p align="center">

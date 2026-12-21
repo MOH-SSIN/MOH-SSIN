@@ -24,7 +24,7 @@ jobs:
       - name: Transparent background and tighter crop
         run: |
           sed -e 's|<rect x="0" y="0" width="1280" height="850" fill="#00000f"></rect>||' \
-              -e 's/width="1280" height="850" viewBox="0 0 1280 850"/width="1280" height="740" viewBox="0 105 1280 740"/' \
+              -e 's/width="1280" height="850" viewBox="0 0 1280 850"/width="1280" height="770" viewBox="0 78 1280 770"/' \
               profile-3d-contrib/profile-night-rainbow.svg > profile-3d-contrib/profile-3d-transparent.svg
 
       - name: Commit and push
