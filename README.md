@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:000000&height=300&section=header&text=MOHCINE%20EZ-ZAHI&fontSize=74&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&desc=Software%20%26%20Security%20Engineering&descSize=22&descColor=8B949E&descAlignY=62&animation=fadeIn" width="100%" alt="Mohcine Ez-zahi, software and security engineering"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3200&pause=900&color=FFFFFF&background=000000&center=true&vCenter=true&width=1000&height=70&lines=Student+%40+1337+Coding+School+(42+Network);Full-stack+%C2%B7+Systems+%C2%B7+Cybersecurity;Security-minded+engineer%3A+auth%2C+RBAC%2C+SIEM;Open+to+internship+opportunities" alt="Student at 1337 Coding School, full-stack, systems, cybersecurity"/>
+<img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/hero.svg" width="100%" alt="Mohcine Ez-zahi, software and security engineering student"/>
 
 <a href="https://www.linkedin.com/in/mohcine-ez-zahi"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:ez.zahi.mohcine@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
