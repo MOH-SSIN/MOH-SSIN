@@ -5,7 +5,7 @@
 </p>
 
 
-## About me
+## <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/icon-about.svg" width="28" alt=""/> About me
 
 > I love using software as a solution for every problem.
 
@@ -15,7 +15,7 @@
 
 <br>
 
-## Projects
+## <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/icon-projects.svg" width="28" alt=""/> Projects
 
 | Project | Stack | What it is |
 | :-- | :-- | :-- |
@@ -28,7 +28,7 @@
 
 <br>
 
-## Languages & Tools
+## <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/icon-tools.svg" width="28" alt=""/> Languages & Tools
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/stack.svg" width="100%" alt="Languages and tools: C, C++, TypeScript, JavaScript, Node.js, React, NestJS, Tailwind CSS, VS Code, Prisma, PostgreSQL, MySQL, Docker, Nginx, Linux, Git, Bash, Vim, Postman"/>
@@ -36,7 +36,7 @@
 
 <br>
 
-## GitHub Stats
+## <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/icon-stats.svg" width="28" alt=""/> GitHub Stats
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/graph3d.svg" width="100%" alt="3D view of my GitHub contributions"/>
@@ -44,7 +44,7 @@
 
 <br>
 
-## Connect with me
+## <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/icon-connect.svg" width="28" alt=""/> Connect with me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohcine-ez-zahi"><img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/connect-linkedin.svg" width="270" alt="LinkedIn: mohcine-ez-zahi"/></a>
