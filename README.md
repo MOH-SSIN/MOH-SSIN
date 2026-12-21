@@ -1,118 +1,66 @@
-<div align="center">
 
-# Ez-zahi Mohcine
 
-**Computer science student at 42 (1337) and EST**<br>
-C · C++ · System programming · Web development
+<h1 align="center">
+  Hi, I'm Ez-zahi Mohcine
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="wave"/>
+</h1>
 
-![42 Network](https://img.shields.io/badge/42-1337-000000?style=for-the-badge&logo=42&logoColor=white)
-![EST](https://img.shields.io/badge/EST-Computer%20Science-0a66c2?style=for-the-badge)
-![Open to work](https://img.shields.io/badge/open%20to-internships%20%26%20junior%20roles-2ea44f?style=for-the-badge)
+ 
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=700&height=220&lines=%F0%9F%92%BB+Computer+Science+Student+at+42+%26+EST;%F0%9F%9A%80+Passionate+about+software;%26+system%2Fweb+development;%E2%9A%99%EF%B8%8F+Exploring+new+tech+%26+building+projects;%F0%9F%90%A7+Linux+%26+networking+lover;%E2%98%86+Future+software+engineer">
+  </a>
+</p>
+<br>
 
-[About](#about) ·
-[Tech stack](#tech-stack) ·
-[Featured projects](#featured-projects) ·
-[All projects](#all-projects) ·
-[Stats](#github-stats) ·
-[Contact](#contact)
+## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
 
-</div>
+<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
 
----
+<br><br>
 
-## About
+- :school: I am a `Student` at **42 Network** and **École Supérieure de Technologie (EST)**.  
+- :technologist: I love using software as a solution for every `problem`.  
+- :computer: I am passionate about `C programming`, `System Programming`, and `Web Development`.  
+- :nerd_face: Always `learning new things` and improving my skills.  
+- :rocket: Exploring new technologies and building `projects`.  
+- :thinking: I'm currently open to a new `internship` or `job opportunity`.  
+- :boom: Check out my [GitHub](https://github.com/MOH-SSIN) for my projects and contributions.
 
-I am a computer science student at the **42 Network** and the **École Supérieure de Technologie (EST)**. I like understanding how things work under the hood, which is why most of my work is in C and C++: shells, servers, memory management, threads and graphics.
+<br>
 
-- I build **system-level projects**: a Unix shell, an IRC server, a multithreaded simulation, a 3D raycasting engine.
-- I also build **web applications** with PHP, Java EE and JavaScript.
-- I am looking for an **internship or a junior position** in software development.
-
----
-
-## Tech stack
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,php,js,html,css,nodejs,laravel,mysql,docker,bash,git,linux" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,php,js,html,css,nodejs,laravel,mysql,git,linux" />
+  <br>
+  <i>And more...</i>
 </p>
 
-| Area | Technologies |
-| --- | --- |
-| **Languages** | C, C++ (98), Java, PHP, JavaScript, Bash |
-| **Systems** | Unix processes and signals, pipes and file descriptors, POSIX threads and mutexes, sockets, memory management |
-| **Web** | HTML, CSS, JavaScript, PHP, Java EE (Servlets and JSP), Node.js, Laravel |
-| **Data** | MySQL, JDBC, `mysqli` |
-| **Tools** | Git and GitHub, Docker, Makefile, Linux |
-| **Concepts** | Data structures, algorithms, networking (TCP/IP, subnetting, routing), object-oriented programming, the STL |
+<br>
 
----
-
-## Featured projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Minishell](https://github.com/MOH-SSIN/Minishell)** | A Unix shell with pipes, redirections, heredoc, quotes, variable expansion and built-in commands | C, readline |
-| **[Cub3D](https://github.com/MOH-SSIN/Cub3D)** | A first-person 3D maze explorer built with raycasting, with textures, doors, a minimap and mouse look | C, MLX42 |
-| **[ft_irc](https://github.com/MOH-SSIN/IRC-Internet-Relay-Chat-)** | An IRC server written from scratch | C++, sockets |
-| **[Philosophers](https://github.com/MOH-SSIN/Philosophers)** | The dining philosophers problem with threads and mutexes, free of data races | C, pthreads |
-| **[Inception](https://github.com/MOH-SSIN/Inception)** | A multi-container infrastructure virtualized with Docker | Docker, Shell |
-| **[CPP Modules](https://github.com/MOH-SSIN/CPP_MODULES)** | Ten modules from classes to templates and the STL, 38 exercises | C++98 |
-
----
-
-## All projects
-
-### 42 curriculum
-
-| Project | Description |
-| --- | --- |
-| [Libft](https://github.com/MOH-SSIN/Libft) | My own C standard library, 43 functions and linked lists |
-| [ft_printf](https://github.com/MOH-SSIN/ft_printf) | A re-implementation of `printf` with variadic functions |
-| [get_next_line](https://github.com/MOH-SSIN/get_next_line) | Reading a file descriptor line by line, with multiple descriptors in the bonus |
-| [Born2beroot](https://github.com/MOH-SSIN/Born2beroot) | A tutorial to install a Debian virtual machine running a WordPress site (fork) |
-| [Minitalk](https://github.com/MOH-SSIN/Minitalk) | A client and a server that talk through UNIX signals |
-| [So_Long](https://github.com/MOH-SSIN/So_Long) | A 2D Pac-Man style game with MiniLibX |
-| [Push_swap](https://github.com/MOH-SSIN/Push_swap) | Sorting with two stacks, using the longest increasing subsequence |
-| [NetPractice](https://github.com/MOH-SSIN/Netpractice) | IPv4 addressing, subnetting and routing, 10 levels solved |
-| [Minishell](https://github.com/MOH-SSIN/Minishell) | A small Bash-like shell |
-| [Philosophers](https://github.com/MOH-SSIN/Philosophers) | Threads, mutexes and synchronization |
-| [Cub3D](https://github.com/MOH-SSIN/Cub3D) | A raycasting 3D game |
-| [CPP Modules](https://github.com/MOH-SSIN/CPP_MODULES) | Object-oriented C++ and the STL |
-| [ft_irc](https://github.com/MOH-SSIN/IRC-Internet-Relay-Chat-) | An IRC server ([team repository](https://github.com/MOH-SSIN/IRC_TEAM)) |
-| [Inception](https://github.com/MOH-SSIN/Inception) | System administration with Docker |
-| [42 Exam](https://github.com/MOH-SSIN/42_EXAM) | Practice code and notes for the 42 exams |
-
-### Web
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Manage Interns](https://github.com/MOH-SSIN/Manage-interns.) | Records internship defenses and generates printable evaluation sheets | PHP, MySQL, JavaScript |
-| [Manage Students](https://github.com/MOH-SSIN/Manage-students) | A CRUD application with login, search, add, edit and delete | Java EE, JSP, MySQL |
-| [Movie Website](https://github.com/MOH-SSIN/Movie-Website) | A responsive streaming-style home page | HTML, CSS, JavaScript |
-
----
-
-## GitHub stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MOH-SSIN&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=C8BE25&icon_color=C8BE25&hide=contribs,issues" alt="GitHub Stats" height="180">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOH-SSIN&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=C8BE25&hide=cmake,makefile,shell&langs_count=8" alt="Top Languages" height="180">
 </p>
 
-<p align="center">
-  <img src="https://github.com/MOH-SSIN/MOH-SSIN/blob/output/github-snake-dark.svg" alt="Contribution snake" />
-</p>
+<br>
 
----
-
-## Contact
+## 📫 Connect with me
 
 <p align="center">
   <a href="mailto:mohssinzahi99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/ezzahi-mohssin-1604b232b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/MOH-SSIN"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/MOH-SSIN/MOH-SSIN/blob/output/github-snake-dark.svg" alt="snake gif" />
 </p>
 
 <p align="center">
-  <i>If one of my projects helps you, a star is always appreciated.</i>
+  <i>⭐ Star my repositories if you find them useful!</i>
 </p>
