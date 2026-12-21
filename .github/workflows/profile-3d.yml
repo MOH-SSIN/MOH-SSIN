@@ -20,6 +20,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Pure black background and tighter crop
+        run: |
+          sed -e 's/fill="#00000f"/fill="#000000"/' \
+              -e 's/width="1280" height="850" viewBox="0 0 1280 850"/width="1280" height="740" viewBox="0 105 1280 740"/' \
+              profile-3d-contrib/profile-night-rainbow.svg > profile-3d-contrib/profile-3d-black.svg
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
