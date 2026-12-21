@@ -22,12 +22,12 @@
 
 <br>
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> Languages & Tools
+## Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,php,js,html,css,nodejs,laravel,mysql,git,linux" />
-  <br>
-  <i>And more...</i>
+  <img src="https://cdn.simpleicons.org/c/7DF9FF" height="42" alt="C" title="C"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/cplusplus/7DF9FF" height="42" alt="C++" title="C++"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/typescript/7DF9FF" height="42" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/javascript/7DF9FF" height="42" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nodedotjs/7DF9FF" height="42" alt="Node.js" title="Node.js"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/react/7DF9FF" height="42" alt="React" title="React"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nestjs/7DF9FF" height="42" alt="NestJS" title="NestJS"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/fastapi/7DF9FF" height="42" alt="FastAPI" title="FastAPI"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/tailwindcss/7DF9FF" height="42" alt="Tailwind CSS" title="Tailwind CSS"/>
+  <br><br>
+  <img src="https://cdn.simpleicons.org/prisma/7DF9FF" height="42" alt="Prisma" title="Prisma"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/postgresql/7DF9FF" height="42" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/mysql/7DF9FF" height="42" alt="MySQL" title="MySQL"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/docker/7DF9FF" height="42" alt="Docker" title="Docker"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nginx/7DF9FF" height="42" alt="Nginx" title="Nginx"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/linux/7DF9FF" height="42" alt="Linux" title="Linux"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/git/7DF9FF" height="42" alt="Git" title="Git"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash/7DF9FF" height="42" alt="Bash" title="Bash"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/vim/7DF9FF" height="42" alt="Vim" title="Vim"/>
 </p>
 
 <br>
