@@ -39,21 +39,6 @@
 
 <br>
 
-## 🏆 Achievements
-
-<p align="center">
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Pull Shark" width="110" title="Pull Shark: 27 merged pull requests">
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Quickdraw" width="110" title="Quickdraw: closed an issue within 5 minutes">
-</p>
-
-<p align="center">
-  <b>Pull Shark</b> · 27 pull requests merged in a team project<br>
-  <b>Quickdraw</b> · closed an issue within 5 minutes of opening it
-</p>
-
-<br>
-
 ## 📊 GitHub Stats
 
 <p align="center">
