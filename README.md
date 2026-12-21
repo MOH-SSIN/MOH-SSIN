@@ -4,13 +4,6 @@
   <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/hero.svg" width="100%" alt="Mohcine Ez-zahi, full-stack developer and software engineer"/>
 </p>
 
- 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1100&color=7DF9FF&center=true&vCenter=true&width=800&height=80&lines=Computer+Science+Student+at+42+%26+EST;Passionate+about+software+%26+system%2Fweb+development;Exploring+new+tech+%26+building+projects;Linux+%26+networking+lover;Future+software+engineer" alt="Computer Science Student at 42 and EST, Linux and networking lover, future software engineer">
-  </a>
-</p>
-<br>
 
 ## About me
 
@@ -46,7 +39,7 @@
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/profile-3d-contrib/profile-3d-transparent.svg" width="100%" alt="3D view of my GitHub contributions"/>
+  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/graph3d.svg" width="100%" alt="3D view of my GitHub contributions"/>
 </p>
 
 <br>
