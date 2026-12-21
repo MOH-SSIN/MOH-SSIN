@@ -25,7 +25,7 @@
 ## Languages & Tools
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/stack.svg" width="100%" alt="Languages and tools: C, C++, TypeScript, JavaScript, Node.js, React, NestJS, FastAPI, Tailwind CSS, Prisma, PostgreSQL, MySQL, Docker, Nginx, Linux, Git, Bash, Vim"/>
+  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/stack.svg" width="100%" alt="Languages and tools: C, C++, TypeScript, JavaScript, Node.js, React, NestJS, Tailwind CSS, VS Code, Prisma, PostgreSQL, MySQL, Docker, Nginx, Linux, Git, Bash, Vim, Postman"/>
 </p>
 
 <br>
