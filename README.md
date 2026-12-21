@@ -1,9 +1,8 @@
 
 
-<h1 align="center">
-  Hi, I'm Ez-zahi Mohcine
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="wave"/>
-</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/hero.svg" width="100%" alt="Mohcine Ez-zahi, full-stack developer and software engineer"/>
+</p>
 
  
 <p align="center">
