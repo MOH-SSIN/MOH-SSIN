@@ -38,19 +38,20 @@
 
 <br>
 
-## 📫 Connect with me
+## Connect with me
 
 <p align="center">
-  <a href="mailto:mohssinzahi99@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/ezzahi-mohssin-1604b232b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mohcine-ez-zahi"><img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/connect-linkedin.svg" width="270" alt="LinkedIn: mohcine-ez-zahi"/></a>
+  <a href="mailto:ez.zahi.mohcine@gmail.com"><img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/connect-email.svg" width="270" alt="Email: ez.zahi.mohcine@gmail.com"/></a>
+  <a href="https://github.com/MOH-SSIN"><img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/connect-github.svg" width="270" alt="GitHub: MOH-SSIN"/></a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="https://github.com/MOH-SSIN/MOH-SSIN/blob/output/github-snake-dark.svg" alt="snake gif" />
+  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/output/github-snake-dark.svg" alt="Contribution snake"/>
 </p>
 
 <p align="center">
-  <i>⭐ Star my repositories if you find them useful!</i>
+  <i>Star my repositories if you find them useful!</i>
 </p>
