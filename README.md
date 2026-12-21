@@ -49,7 +49,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/output/github-snake-dark.svg" alt="Contribution snake"/>
+  <img src="https://raw.githubusercontent.com/MOH-SSIN/MOH-SSIN/main/assets/snake3d.svg" width="100%" alt="3D snake eating my GitHub contributions"/>
 </p>
 
 <p align="center">
