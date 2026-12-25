@@ -419,6 +419,7 @@
 <polygon points="794.0,456.0 808.0,463.0 794.0,470.0 780.0,463.0" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="0.6"/>
 <polygon points="752.0,463.0 766.0,470.0 752.0,477.0 738.0,470.0" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="0.6"/>
 <polygon points="738.0,461.8 752.0,468.8 752.0,477.0 738.0,470.0" fill="#0f3f46"/><polygon points="766.0,461.8 752.0,468.8 752.0,477.0 766.0,470.0" fill="#165a63"/><polygon points="752.0,454.8 766.0,461.8 752.0,468.8 738.0,461.8" fill="#1d7480"/>
+<polygon points="780.0,463.0 794.0,470.0 780.0,477.0 766.0,470.0" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="0.6"/>
 <text x="30" y="524" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#e6edf3"><tspan fill="#7df9ff" font-weight="700">459</tspan> contributions in the last year</text>
 <text x="656" y="524" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">Less</text>
 <rect x="664" y="512" width="14" height="14" rx="3" fill="#ffffff0f"/>
